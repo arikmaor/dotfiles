@@ -3,23 +3,18 @@ brew install --cask \
   alacritty \
   font-meslo-lg-nerd-font \
   spotify \
-  whatsapp \
   brave-browser \
   slack \
   visual-studio-code \
-  rider \
   google-cloud-sdk \
-  powershell \
   docker-desktop \
   vlc \
   zoom \
   insta360-studio \
   qbittorrent \
-  gcloud-cli \
-  windows-app
+  gcloud-cli
 
 brew install \
-  azure-cli \
   btop \
   fd \
   ffmpeg \
@@ -46,7 +41,6 @@ brew install \
   stern \
   stow \
   temporal \
-  tesseract \
   tfenv \
   tig \
   tmux \
